@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="birthday-bg.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Celebration Music -->
+    <audio id="celebrationMusic">
+        <source src="birthday-celebration.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="cake-container">
+        <div class="candles">
+            <div class="candle" onclick="blowCandle(this)">
+                <div class="flame"></div>
+            </div>
+            <div class="candle" onclick="blowCandle(this)">
+                <div class="flame"></div>
+            </div>
+            <div class="candle" onclick="blowCandle(this)">
+                <div class="flame"></div>
+            </div>
+        </div>
+        <div class="cake">
+            <div class="icing"></div>
+        </div>
+    </div>
+
+    <p class="instruction">Click the candles to blow them out!</p>
+
+    <!-- The Hidden Letter with Picture -->
+    <div class="letter-container" id="letter">
+        <div class="letter-content">
+            <div class="letter-text">
+                <h1>Happi, Happi, Happi Birthday Boiiiiii!!!!!!!</h1>
+                <p>
+                    I'm really sorry kase website lang muna yung gift ko sayu for your birthday, 
+                    but promise kapag nakabalik me sa manila I'll give you a proper gift na hehehehe. 
+                    (I don't know how to start a letter so bare with me, ok???)
+                </p>
+                <p>
+                    I really couldn't remember how we became friends (sorry dory ang memory) pero di na tayo pwede mag f.o kase you know soooo much na, 
+                    to the point na mas marami ka pang alam compared kay eunice HAHAHAHHA.
+                </p>
+                <p>
+                    Anyways, even though I've only known you for 3 years? (Di ko sure basta almost 2 years) 
+                    Thank you for being my musical, random stuff, and qpal buddy. 
+                    Thank you kase di mo pa din tinatapos streak natin sa tiktok kahit na alam ko minsan nab-bwisit kana sa pang r-rangebait ko (aware ako) HAHAHAHAHA.
+                </p>
+                <p>
+                    On a serious note, thank you for being there for me, for being my polites kapag minsan gusto ko na maging pancake. 
+                    Thank you kase sinasabayan mo ko sa lahat ng weird shits ko, like obsession ko kay jeonghan and me being a musical kid.
+                </p>
+                <p>
+                    I hope di ka pa kunin ng mga aliens kase mawawalan ako ng hb tapos wala nang sasampal sakin ng katotohanan na delulu lang ako sa kada interactions ko with my crush.
+                </p>
+                <p>
+                    Wishing you a very happy birthday boiiiii hehehehe and sana macrush back kana ng crush mo this time.
+                </p>
+                <div class="signature-section">
+                    <p class="signature">
+                        From your very pretty, caring, and lovable hg,<br>
+                        <strong>Cha Cha</strong>
+                    </p>
+                    <div class="jumping-picture">
+                        <img src="birthday-person.png" alt="Birthday Person">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Volume Control -->
+    <div class="volume-control">
+        <label for="volume">🔊 Volume:</label>
+        <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
